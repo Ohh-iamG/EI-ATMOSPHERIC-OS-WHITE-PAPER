@@ -128,7 +128,7 @@ Federal and state regulatory bodies license the complete stack to conduct top-do
 The Atmospheric OS™ suite, panel integrations, and formal standing offer arrangements for government agencies are managed through Earth-I's compliance division.
 
 To review the comprehensive technical blueprint, verify sovereign cloud infrastructure parameters, establish a government trial environment, or discuss formal procurement pathways:
- **legal@earthi.ltd** **Earth-I Ltd** | ABN 15 698 228 692 | Western Australia
+ **legal@earthi.ltd** **Earth-I Ltd** | ABN 15 698 220 692 | Western Australia
 
 <img width="1050" height="9" alt="RAINBOW" src="https://github.com/user-attachments/assets/b0d6985a-ab8d-4231-9d97-2756e390e870" />
 
