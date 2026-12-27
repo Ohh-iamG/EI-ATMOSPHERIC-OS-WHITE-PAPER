@@ -23,7 +23,7 @@ Calibrated directly against the **National Greenhouse and Energy Reporting (NGER
 By fusing public-domain ground monitoring datasets with high-resolution column-averaged satellite telemetry, Atmospheric OS™ eliminates the structural vulnerabilities of retrospective, spreadsheet-based carbon accounting.
 
 > ###  Zero-Footprint Data Model
-> Application infrastructure is hosted within sovereign Australian cloud (**Google Cloud, Sydney region**), while all case file data resides exclusively within the client's own managed environment (**Supabase, ap-southeast-2**). Earth-I Ltd retains zero client emissions data, zero facility profiles, and zero audit records.
+> Application infrastructure is hosted within sovereign Australian cloud (**Google Cloud, Sydney region**), while all case file data resides exclusively within the client's own managed environment (**Supabase, ap-southeast-2**). EARTHI PTY. LTD. retains zero client emissions data, zero facility profiles, and zero audit records.
 
 <img width="1050" height="9" alt="RAINBOW" src="https://github.com/user-attachments/assets/b0d6985a-ab8d-4231-9d97-2756e390e870" />
 
@@ -128,16 +128,16 @@ Federal and state regulatory bodies license the complete stack to conduct top-do
 The Atmospheric OS™ suite, panel integrations, and formal standing offer arrangements for government agencies are managed through Earth-I's compliance division.
 
 To review the comprehensive technical blueprint, verify sovereign cloud infrastructure parameters, establish a government trial environment, or discuss formal procurement pathways:
- **legal@earthi.ltd** **Earth-I Ltd** | ABN 15 698 228 692 | Western Australia
+ **legal@earthi.ltd** **EARTHI PTY. LTD.** | ABN 15 698 220 692 | Western Australia
 
 <img width="1050" height="9" alt="RAINBOW" src="https://github.com/user-attachments/assets/b0d6985a-ab8d-4231-9d97-2756e390e870" />
 
 ### Trademarks & Legal Notices
 | EARTH—I™ | Ethics Gate™ | Drift Guard™ | 100-Domain Alignment Matrix™ | Regeneration OS™ | Rhythm Engine™ | Return Metrics™ |
 
-| BIOPHYSICAL OS™ | LIFE OS™ | INDUSTRIAL OS™ | ATMOSPHERIC OS™ | *are trademarks of Earth‑I Ltd* | 
+| BIOPHYSICAL OS™ | INDUSTRIAL OS™ | ATMOSPHERIC OS™ | *are unregistered trade marks of EARTHI PTY. LTD. (applications pending)* | 
 
-1. **Proprietary Notice & Trademarks:** All rights reserved. ATMOSPHERIC OS™, LIFE OS™, BIOPHYSICAL OS™, INDUSTRIAL OS™, Ethics Gate™, Drift Guard™, 100-Domain Alignment Matrix™, Rhythm Engine™, and Return Metrics™ are proprietary trademarks of Earth-I Ltd. Unauthorized use, reproduction, or distribution is strictly prohibited.
+1. **Proprietary Notice & Trademarks:** All rights reserved. ATMOSPHERIC OS™, BIOPHYSICAL OS™, INDUSTRIAL OS™, Ethics Gate™, Drift Guard™, 100-Domain Alignment Matrix™, Rhythm Engine™, and Return Metrics™ are proprietary trademarks of EARTHI PTY. LTD. Unauthorized use, reproduction, or distribution is strictly prohibited.
 2. **Regulatory & Compliance Disclaimer:** While engineered to align with NGER Act thresholds, the Safeguard Mechanism, and AASB S2 climate disclosure requirements, utilization of this technical documentation or the software framework does not constitute formal legal, financial, or statutory environmental auditing advice. 
 3. **Open-Source vs. Proprietary Licensing:** Publication of this white paper or repository structure on GitHub does not grant a public license to replicate, compile, or commercially exploit the underlying software stack, the Forensic Audit Engine, or the Sovereign Audit Platform architectures.
 
